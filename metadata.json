@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Sarathi AI: The Ultimate Interview Mentor",
+  "description": "An advanced AI-powered interview preparation platform that provides technical, domain-specific, and soft-skills guidance using Gemini 3 Pro and high-fidelity text-to-speech.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
